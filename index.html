@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Branch margin control | Fieldline Supply</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="evidence/snapshot.js" defer></script>
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <aside class="rail" aria-label="Dashboard sections">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>Fieldline<span>Supply</span></span></div>
+    <nav class="nav">
+      <a href="#overview" aria-current="location"><span aria-hidden="true">▦</span> Margin overview</a>
+      <a href="#order-detail"><span aria-hidden="true">▤</span> Order detail</a>
+    </nav>
+    <div class="rail-foot"><span>Reporting basis</span><strong>Order month · USD</strong><small>Fictional operating data</small></div>
+  </aside>
+
+  <main id="overview">
+    <div class="topline">
+      <span>Operations reporting <span aria-hidden="true">/</span> Branch performance</span>
+      <span class="status" id="refresh-status">Loading snapshot</span>
+    </div>
+    <header class="hero">
+      <div><h1>Branch margin</h1><p>Compare locations and trace margin changes to source orders.</p></div>
+      <div class="filters" aria-label="Report filters">
+        <label>Period<select id="period"></select></label>
+        <label>Branch<select id="branch"></select></label>
+        <label>Snapshot<select id="checkpoint"></select></label>
+      </div>
+    </header>
+    <p id="data-error" role="alert" hidden></p>
+    <section class="kpi-grid" aria-label="Margin metrics" id="metrics"></section>
+
+    <div class="main-grid">
+      <section class="panel branch-panel" aria-labelledby="branch-heading">
+        <div class="panel-head">
+          <div><h2 id="branch-heading">Gross margin by branch</h2><p id="chart-note">Compare month-end rates against the margin target.</p></div>
+          <span class="target-chip" id="chart-target"></span>
+        </div>
+        <div class="chart-legend"><span><i class="legend-current"></i><span id="current-month"></span></span>
+          <span id="prior-legend"><i class="legend-prior"></i><span id="prior-month"></span></span>
+          <span><i class="legend-target"></i>Target</span>
+        </div>
+        <div class="branch-chart" id="branch-chart"></div>
+        <div class="chart-axis" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div>
+      </section>
+      <section class="panel impact-panel" aria-labelledby="impact-heading">
+        <div class="panel-head"><div><h2 id="impact-heading">What changed</h2><p>Reconciliation across saved snapshots</p></div></div>
+        <div id="changes" class="changes"></div>
+      </section>
+    </div>
+
+    <section id="order-detail" class="panel orders-panel" aria-labelledby="orders-heading">
+      <div class="panel-head"><div><h2 id="orders-heading">Order drill-down</h2><p id="order-note">Line and adjustment evidence for the selected filters</p></div><span id="order-count" class="count-chip"></span></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable order table">
+        <table>
+          <thead><tr><th scope="col">Order</th><th scope="col">Branch</th><th scope="col">Order date</th><th scope="col" class="number">Net sales</th><th scope="col" class="number">Gross profit</th><th scope="col" class="number">Adjustments</th></tr></thead>
+          <tbody id="order-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer class="footer"><span>Margin = gross profit ÷ net sales</span><span id="run-revision"></span></footer>
+  </main>
+
+  <dialog id="order-dialog" aria-labelledby="order-title">
+    <div class="dialog-head"><div><div class="dialog-label">Source order</div><h2 id="order-title"></h2><p id="order-context"></p></div>
+      <form method="dialog"><button class="close-button" type="submit" aria-label="Close order details">×</button></form></div>
+    <div id="order-evidence"></div>
+  </dialog>
+</body>
+</html>

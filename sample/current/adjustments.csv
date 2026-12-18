@@ -1,0 +1,5 @@
+event_id,order_id,line_id,posted_on,kind,sales_reversal_cents,cost_reversal_cents
+RT-0401,FL-1008,01,2026-04-28,return,16000,10000
+RT-0503,FL-2005,01,2026-05-16,return,20000,12000
+RT-0504,FL-2005,01,2026-05-22,return,10000,6000
+CR-0601,FL-2005,01,2026-06-03,credit,75000,0

@@ -1,0 +1,41 @@
+order_id,line_id,description,sales_cents,cost_cents
+FL-1001,01,Packing bench units,320000,220000
+FL-1001,02,Shipping totes,190000,133000
+FL-1002,01,Wall bin racks,340000,245000
+FL-1002,02,Parts trays,200000,135000
+FL-1003,01,Storage shelving,400000,305000
+FL-1003,02,Wire baskets,200000,152000
+FL-1004,01,Reusable totes,350000,260000
+FL-1004,02,Divider kits,180000,130000
+FL-1005,01,Warehouse bins,500000,340000
+FL-1005,02,Label packs,280000,185000
+FL-1006,01,Counter displays,245000,170000
+FL-1006,02,Clear storage bins,146000,101000
+FL-1007,01,Shelf organizers,410000,281000
+FL-1007,02,Bin dividers,245000,180000
+FL-1008,01,Stacking crates,432000,309000
+FL-1008,02,Bin labels,240000,169000
+FL-1009,01,Small parts cabinets,370000,260000
+FL-1009,02,Cabinet label sets,198000,132000
+FL-1010,01,Pallet organizers,480000,311000
+FL-1010,02,Stacking spacers,208000,139000
+FL-2001,01,Packing bench units,300000,222000
+FL-2001,02,Shipping totes,180000,138000
+FL-2002,01,Retail shelving,420000,275000
+FL-2002,02,Display trays,200000,135000
+FL-2003,01,Wood shop cabinets,500000,405000
+FL-2003,02,Stackable trays,260000,195000
+FL-2004,01,Warehouse shelving,300000,205000
+FL-2004,02,Fastener drawers,180000,145000
+FL-2005,01,Warehouse bins,500000,305000
+FL-2005,02,Label packs,350000,225000
+FL-2006,01,Counter displays,285000,217000
+FL-2006,02,Clear storage bins,165000,113000
+FL-2007,01,Shelf organizers,400000,270000
+FL-2007,02,Bin dividers,250000,165000
+FL-2008,01,Stacking crates,500000,331000
+FL-2008,02,Bin labels,280000,206000
+FL-2009,01,Small parts cabinets,350000,228000
+FL-2009,02,Cabinet label sets,185000,127000
+FL-2010,01,Pallet organizers,480000,340000
+FL-2010,02,Stacking spacers,230000,165000

@@ -1,0 +1,51 @@
+{
+  "browser": "Chromium 160.0.8195.19",
+  "runtime": "v24.22.1",
+  "mode": "file://, offline context, --disable-gpu",
+  "desktop": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "body": 1440,
+    "kpiColumns": 4,
+    "controlsVisible": true
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "body": 390,
+    "kpiColumns": 2,
+    "controlsVisible": true
+  },
+  "checks": [
+    "desktop layout",
+    "latest May company metrics",
+    "validated source cutoff",
+    "two visible reconciliation changes",
+    "original attribution correction keeps company totals",
+    "credit net adjustment visible",
+    "original company metrics",
+    "Harbor above threshold before branch correction",
+    "Harbor below threshold after correction",
+    "Harbor June checkpoint as-of",
+    "same company result at corrected checkpoint",
+    "chart click filters to Ridge",
+    "Ridge keeps shifted order",
+    "order drilldown identifies corrected branch and date",
+    "keyboard closes source order dialog",
+    "April company metrics",
+    "changing period leaves May alerts out of view",
+    "late credit trace includes posted date and order grain",
+    "two returns survive in the same credited line",
+    "mobile layout without document overflow",
+    "mobile loads the same controls",
+    "mobile order ID, sales and profit fit without table scrolling",
+    "mobile branch filter and three source adjustments",
+    "mobile order dialog fits",
+    "no external browser requests",
+    "no browser console warnings or errors"
+  ]
+}
