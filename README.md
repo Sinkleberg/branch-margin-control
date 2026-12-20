@@ -1,5 +1,7 @@
 # Branch margin control
 
+![A branch margin chart shows Harbor dropping from 30 to 25 percent after an attribution correction, below its 27 percent target.](evidence/cover.png)
+
 [Open the offline dashboard](index.html) or inspect the [desktop preview](evidence/dashboard.png) and [mobile preview](evidence/dashboard-mobile.png). Keep the files in their original relative folders. The dashboard runs from `file://`. Fieldline Supply and its data are fictional.
 
 ## Results
